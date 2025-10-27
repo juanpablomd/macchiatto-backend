@@ -1,0 +1,27 @@
+[
+    {
+        "text": "¡Excelente producto! Me llegó en perfecto estado y funciona de maravilla.",
+        "date": "2024-12-16T10:15:00Z",
+        "userId": "1"
+    },
+    {
+        "text": "El envío fue rápido, pero el producto llegó con un pequeño daño. Aún así, es funcional.",
+        "date": "2024-12-15T15:45:00Z",
+        "userId": "2"
+    },
+    {
+        "text": "No me gustó mucho el diseño, esperaba algo diferente, pero en general cumple su función.",
+        "date": "2024-12-14T08:30:00Z",
+        "userId": "3"
+    },
+    {
+        "text": "¡Me encantó! Muy buena calidad y fácil de usar. Definitivamente lo recomiendo.",
+        "date": "2024-12-13T12:10:00Z",
+        "userId": "4"
+    },
+    {
+        "text": "El producto es bueno, pero el soporte al cliente dejó mucho que desear.",
+        "date": "2024-12-12T18:05:00Z",
+        "userId": "5"
+    }
+]

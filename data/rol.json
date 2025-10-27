@@ -1,0 +1,14 @@
+[
+    {
+      "id": "01",
+      "name": "Admin"
+    },
+    {
+      "id": "02",
+      "name": "User"
+    },
+    {
+      "id": "03",
+      "name": "Manager"
+    }
+  ]

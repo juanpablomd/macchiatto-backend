@@ -1,0 +1,110 @@
+[
+    {
+      "id": 101,
+      "name": "Espresso Coffee",
+      "quantity": 50,
+      "category": "1",
+      "stock": 100,
+      "price": 2.50,
+      "description": "A shot of intense and aromatic espresso coffee.",
+      "image": "https://example.com/espresso.jpg",
+      "score": 4.8,
+      "available": true
+    },
+    {
+      "id": 102,
+      "name": "Latte Coffee",
+      "quantity": 40,
+      "category": "1",
+      "stock": 80,
+      "price": 3.50,
+      "description": "Smooth coffee with steamed milk and a touch of foam.",
+      "image": "",
+      "score": 4.7,
+      "available": true
+    },
+    {
+      "id": 103,
+      "name": "Mocha Coffee",
+      "quantity": 30,
+      "category": "1",
+      "stock": 60,
+      "price": 4.00,
+      "description": "Coffee with chocolate, steamed milk, and whipped cream.",
+      "image": "",
+      "score": 4.9,
+      "available": true
+    },
+    {
+      "id": 104,
+      "name": "Classic Cup",
+      "quantity": 20,
+      "category": "2",
+      "stock": 50,
+      "price": 10.00,
+      "description": "White ceramic cup with an elegant design.",
+      "image": "",
+      "score": 4.6,
+      "available": true
+    },
+    {
+      "id": 105,
+      "name": "Big Cup",
+      "quantity": 15,
+      "category": "2",
+      "stock": 30,
+      "price": 15.00,
+      "description": "Large ceramic cup, ideal for long coffees.",
+      "image": "",
+      "score": 4.5,
+      "available": true
+    },
+    {
+      "id": 106,
+      "name": "Travel Cup",
+      "quantity": 25,
+      "category": "2",
+      "stock": 40,
+      "price": 20.00,
+      "description": "Thermal travel cup, keeps your coffee hot.",
+      "image": "",
+      "score": 4.7,
+      "available": true
+    },
+    {
+      "id": 107,
+      "name": "Butter Croissant",
+      "quantity": 60,
+      "category": "3",
+      "stock": 120,
+      "price": 2.00,
+      "description": "Crispy and golden croissant made with pure butter.",
+      "image": "",
+      "score": 4.8,
+      "available": true
+    },
+    {
+      "id": 108,
+      "name": "Dulce de Leche Medialuna",
+      "quantity": 50,
+      "category": "3",
+      "stock": 100,
+      "price": 2.50,
+      "description": "Medialuna filled with dulce de leche, irresistible.",
+      "image": "",
+      "score": 4.9,
+      "available": true
+    },
+    {
+      "id": 109,
+      "name": "Oatmeal Cookies",
+      "quantity": 40,
+      "category": "3",
+      "stock": 80,
+      "price": 1.50,
+      "description": "Healthy oatmeal cookies with chocolate chunks.",
+      "image": "",
+      "score": 4.6,
+      "available": true
+    }
+  ]

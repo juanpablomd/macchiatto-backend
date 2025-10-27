@@ -1,0 +1,153 @@
+[{
+  "_id": {
+    "$oid": "67a533b36a8c1e45de4161d4"
+  },
+  "id": 101,
+  "name": "Espresso Coffee",
+  "quantity": 50,
+  "category": {
+    "$oid": "67a527a26a8c1e45de4161a7"
+  },
+  "stock": 100,
+  "price": 2.5,
+  "description": "A shot of intense and aromatic espresso coffee.",
+  "image": "https://i.pinimg.com/736x/e6/08/15/e60815252fe4d7c21e74f5fed513a0e9.jpg",
+  "available": true,
+  "points": 5
+},
+{
+  "_id": {
+    "$oid": "67a533b36a8c1e45de4161d5"
+  },
+  "id": 102,
+  "name": "Latte Coffee",
+  "quantity": 40,
+  "category": {
+    "$oid": "67a527a26a8c1e45de4161a7"
+  },
+  "stock": 80,
+  "price": 3.5,
+  "description": "Smooth coffee with steamed milk and a touch of foam.",
+  "image": "https://i.pinimg.com/736x/64/5c/a4/645ca406c75f3976158a3b17a6fc03bd.jpg",
+  "available": true,
+  "points": 7
+},
+{
+  "_id": {
+    "$oid": "67a533b36a8c1e45de4161d6"
+  },
+  "id": 103,
+  "name": "Mocha Coffee",
+  "quantity": 30,
+  "category": {
+    "$oid": "67a527a26a8c1e45de4161a7"
+  },
+  "stock": 60,
+  "price": 4,
+  "description": "Coffee with chocolate, steamed milk, and whipped cream.",
+  "image": "https://i.pinimg.com/736x/71/53/9a/71539aff0387ab8c23476269d357624e.jpg",
+  "available": true,
+  "points": 9
+},
+{
+  "_id": {
+    "$oid": "67a533b36a8c1e45de4161d7"
+  },
+  "id": 104,
+  "name": "Classic Cup",
+  "quantity": 20,
+  "category": {
+    "$oid": "67a527a26a8c1e45de4161a8"
+  },
+  "stock": 50,
+  "price": 10,
+  "description": "White ceramic cup with an elegant design.",
+  "image": "https://i.pinimg.com/736x/f5/10/1c/f5101cf597a77b7492b4c098d6bf66a5.jpg",
+  "available": true,
+  "points": 11
+},
+{
+  "_id": {
+    "$oid": "67a533b36a8c1e45de4161d8"
+  },
+  "id": 105,
+  "name": "Big Cup",
+  "quantity": 15,
+  "category": {
+    "$oid": "67a527a26a8c1e45de4161a8"
+  },
+  "stock": 30,
+  "price": 15,
+  "description": "Large ceramic cup, ideal for long coffees.",
+  "image": "https://i.pinimg.com/736x/ed/1d/63/ed1d6360cb02e96ce5c50415938216cb.jpg",
+  "available": true,
+  "points": 13
+},
+{
+  "_id": {
+    "$oid": "67a533b36a8c1e45de4161d9"
+  },
+  "id": 106,
+  "name": "Travel Cup",
+  "quantity": 25,
+  "category": {
+    "$oid": "67a527a26a8c1e45de4161a8"
+  },
+  "stock": 40,
+  "price": 20,
+  "description": "Thermal travel cup, keeps your coffee hot.",
+  "image": "https://i.pinimg.com/736x/3f/90/7e/3f907e7285777695e70fa11fd59c53a1.jpg",
+  "available": true,
+  "points": 15
+},
+{
+  "_id": {
+    "$oid": "67a533b36a8c1e45de4161da"
+  },
+  "id": 107,
+  "name": "Butter Croissant",
+  "quantity": 60,
+  "category": {
+    "$oid": "67a527a26a8c1e45de4161a9"
+  },
+  "stock": 120,
+  "price": 2,
+  "description": "Crispy and golden croissant made with pure butter.",
+  "image": "https://i.pinimg.com/736x/b3/f9/8a/b3f98ae0b6710dcc419a8b3e476b4f3d.jpg",
+  "available": true,
+  "points": 1
+},
+{
+  "_id": {
+    "$oid": "67a533b36a8c1e45de4161db"
+  },
+  "id": 108,
+  "name": "Dulce de Leche Medialuna",
+  "quantity": 50,
+  "category": {
+    "$oid": "67a527a26a8c1e45de4161a9"
+  },
+  "stock": 100,
+  "price": 2.5,
+  "description": "Medialuna filled with dulce de leche, irresistible.",
+  "image": "https://i.pinimg.com/736x/02/48/90/024890d527c681b908238959a406a7cf.jpg",
+  "available": true,
+  "points": 1
+},
+{
+  "_id": {
+    "$oid": "67a533b36a8c1e45de4161dc"
+  },
+  "id": 109,
+  "name": "Oatmeal Cookies",
+  "quantity": 40,
+  "category": {
+    "$oid": "67a527a26a8c1e45de4161a9"
+  },
+  "stock": 80,
+  "price": 1.5,
+  "description": "Healthy oatmeal cookies with chocolate chunks.",
+  "image": "https://i.pinimg.com/736x/85/da/13/85da1372e552c89e67f256a7d9c100b7.jpg",
+  "available": true,
+  "points": 1
+}]

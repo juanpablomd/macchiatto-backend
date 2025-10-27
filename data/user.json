@@ -1,0 +1,52 @@
+[
+    {
+      "id":1,
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "john.doe@example.com",
+      "password": "password123",
+      "address": "123 Main St, Springfield",
+      "phone": 5551234567,
+      "rol": "64f1a2b3c4d5e6f7a8b9c0d1"
+    },
+    {
+      "id":2,
+      "firstName": "Jane",
+      "lastName": "Smith",
+      "email": "jane.smith@example.com",
+      "password": "securepassword",
+      "address": "456 Elm St, Metropolis",
+      "phone": 5559876543,
+      "rol": "64f1a2b3c4d5e6f7a8b9c0d2"
+    },
+    {
+      "id":3,
+      "firstName": "Alice",
+      "lastName": "Johnson",
+      "email": "alice.johnson@example.com",
+      "password": "alicepassword",
+      "address": "789 Oak St, Smalltown",
+      "phone": 5554567890,
+      "rol": "64f1a2b3c4d5e6f7a8b9c0d1"
+    },
+    {
+      "id":4,
+      "firstName": "Bob",
+      "lastName": "Brown",
+      "email": "bob.brown@example.com",
+      "password": "bobpassword",
+      "address": "321 Pine St, Gotham",
+      "phone": 5553216547,
+      "rol": "64f1a2b3c4d5e6f7a8b9c0d3"
+    },
+    {
+      "id":5,
+      "firstName": "Charlie",
+      "lastName": "Davis",
+      "email": "charlie.davis@example.com",
+      "password": "charliepassword",
+      "address": "654 Cedar St, Star City",
+      "phone": 5556541238,
+      "rol": "64f1a2b3c4d5e6f7a8b9c0d2"
+    }
+  ]

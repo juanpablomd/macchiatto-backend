@@ -1,0 +1,14 @@
+import mongoose from "mongoose";
+
+const { Schema, models, model } = mongoose;
+
+const categorySchema = new Schema(
+    {
+        name: { type: String, required: true },
+    },
+    { collection: "category" } // Especifica el nombre de la colección
+);
+
+const Category = models.category || model("category", categorySchema);
+
+export default Category;
